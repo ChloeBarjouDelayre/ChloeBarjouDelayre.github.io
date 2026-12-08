@@ -20,7 +20,7 @@ This is a list of my publications. You can also find them on [ADS](https://ui.ad
 <br><strong>Barjou-Delayre, C. </strong> , Rosnet, P. , Ravoux, C. et al., 2026, sumbitted to A&amp;A - <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260111139B/abstract">ADS</a></p>
 
 <p style="margin-top:0.3cm;"> 2. <em>The impact of synthetic filters on SNIa ZTF light-curves </em>
-<br><strong>Barjou-Delayre, C. </strong> , Rosnet, P., 2024, Moriond Proceeding, p319-320 - <a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260111139B/abstract">Moriond Proceeding</a></p>
+<br><strong>Barjou-Delayre, C. </strong> , Rosnet, P., 2024, Moriond Proceeding, p319-320 - <a href="https://moriond.in2p3.fr/2024/Cosmology/DOI/DOI_Moriond_Cosmology_2024.html">Moriond Proceeding</a></p>
 
 ### Significant contribution
 ---
